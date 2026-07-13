@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Information Form</title>
+    <style>
+        /* Basic styling to center and clean up the form */
+        body { font-family: Arial, sans-serif; background-color: #f4f4f9; display: flex; justify-content: center; padding: 50px; }
+        .form-container { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); width: 400px; }
+        h2 { text-align: center; color: #333; }
+        label { display: block; margin-top: 15px; color: #666; }
+        input, select, textarea { width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        button { width: 100%; padding: 12px; background-color: #04AA6D; color: white; border: none; border-radius: 4px; cursor: pointer; margin-top: 20px; font-size: 16px; }
+        button:hover { opacity: 0.9; }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2></h2>
+    <!-- The 'action' attribute is where the data is sent; 'method' is how it's sent -->
+    <form  method="POST" action="/addStudent">
+        
+        <!-- Text First Name -->
+        <label for="fullname">First Name</label>
+        <input type="text" id="fullname" name="firstname" placeholder="John" required>
+
+        <label for="fullname">Father Name</label>
+        <input type="text" id="fullname" name="fname" placeholder="John Doe" required>
+
+        <!-- Course Input -->
+        <label for="email">Enter Course </label>
+        <input type="text" id="email" name="course" placeholder="Full-stack" required>
+
+
+
+         <!-- contact Input -->
+         <label for="contact">Enter Contact </label>
+         <input type="phone" id="contact" name="contact" placeholder="03xxxxxxx" required>
+        <!-- Submit Button -->
+        <button type="submit">Save Information</button>
+    </form>
+</div>
+
+</body>
+</html>
