@@ -1,0 +1,5 @@
+This is text file 
+Test Case ID: TC001
+Description: Verify user login functionality  
+Input: username=testuser, password=Password123  
+Status: Passed 

@@ -1,0 +1,25 @@
+pacakge and moduole ka topic 
+phle ham ne module ki flie baanai wah 
+module likhe, or us moduole ko usexd kia other files 
+
+python -m pacakge.data  >>>  to run 
+
+
+#pacakge 1 dictionary hai jha , ham different files me module likhty hai or
+1 fiel , _init_.py ki hoti hai jis me kuch nh likh ty
+2 files me modules likhty hai jo reqwuired hai ya need hai
+1 file me, modules ko import krwaty hai or 
+
+from pacakge.operation import multiply
+from pacakge.advance import square
+ ase import krty hai 
+python -m pacakge.data  >>>  to run 
+ase direct run krty hai 
+
+###
+modules / pacakge me dif
+module single file me hoty hai or another file me used hojta htai 
+ or pacakge 
+
+ pacakge me differnet files hoti hai , dif files me used krskty hai 
+ 

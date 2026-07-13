@@ -1,0 +1,36 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container mt-5">
+        <form action="" enctype="multipart/form-data" method="POST" >
+            <h1 class="text-center">Job Form</h1>
+                <!-- Text First Name -->
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" class="form-control mb-3" name="fname" placeholder="John" required>
+
+        <!-- Course Input -->
+        <label for="email">Enter Experience </label>
+        <input type="text" id="email" name="experience" class="form-control  mb-3" placeholder="1 year" required>
+
+
+         <!-- contact Input -->
+         <label for="contact">Enter Contact </label>
+         <input type="phone" id="contact" name="contact" class="form-control  mb-3" placeholder="03xxxxxxx" required>
+
+           
+  <!-- file Input -->
+  <label for="contact">Uploade profile picture</label>
+  <input type="file" id="contact" name="file" placeholder="uploade  picture" class="form-control mb-3" required>
+
+  <button type="submit" class="btn btn-dark">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
